@@ -2242,6 +2242,65 @@ CONTAINMENT::Isolated both endpoints in EDR; revoked Kerberos TGTs; blocked C2 I
         border: 1px solid #34465f !important;
       }
 
+      /* Theme-token fallback: derive output colors from Material's active
+         palette instead of relying on a particular scheme attribute name.
+         This is intentionally last so it overrides stale hard-coded colors. */
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-out-table,
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-event-table,
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-out-table tbody,
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-event-table tbody {
+        background: var(--md-default-bg-color) !important;
+        color: var(--md-typeset-color) !important;
+        border-color: var(--md-default-fg-color--lightest) !important;
+      }
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-out-table thead th,
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-event-table thead th {
+        background: var(--md-code-bg-color) !important;
+        color: var(--md-typeset-color) !important;
+        border-color: var(--md-default-fg-color--lightest) !important;
+      }
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-out-table tbody tr,
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-out-table tbody td,
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-out-table tbody th,
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-event-table tbody tr,
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-event-table tbody td,
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-event-table tbody th {
+        background: var(--md-default-bg-color) !important;
+        color: var(--md-typeset-color) !important;
+        border-color: var(--md-default-fg-color--lightest) !important;
+      }
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-out-table tbody tr:nth-child(even) > td,
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-out-table tbody tr:nth-child(even) > th,
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-event-table tbody tr:nth-child(even) > td,
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-event-table tbody tr:nth-child(even) > th {
+        background: color-mix(in srgb, var(--md-default-bg-color) 90%, var(--md-default-fg-color) 10%) !important;
+      }
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-out-table tbody td *,
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-out-table tbody th *,
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-event-table tbody td *,
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-event-table tbody th * {
+        color: inherit !important;
+      }
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-event-table .event-id {
+        color: var(--md-accent-fg-color) !important;
+      }
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-event-table .event-fields,
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-event-table .event-attack,
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-event-table .event-guidance,
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-event-table .event-guidance * {
+        color: var(--md-typeset-color) !important;
+      }
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-out-table code,
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-event-table code {
+        background: var(--md-code-bg-color) !important;
+        color: var(--md-typeset-color) !important;
+        border-color: var(--md-default-fg-color--lightest) !important;
+      }
+      #psv-app.psv-workbench-v2 .psv-tool-page .psv-events-output .psv-event-table-wrap {
+        background: var(--md-default-bg-color) !important;
+        border-color: var(--md-default-fg-color--lightest) !important;
+      }
+
 `;
 
       if (!existingStyle) document.head.appendChild(style);
