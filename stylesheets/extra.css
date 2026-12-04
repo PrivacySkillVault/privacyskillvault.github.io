@@ -2954,3 +2954,74 @@ html[data-md-color-scheme="slate"] body #psv-app.psv-workbench-v2 .psv-tool-page
   background: #0b1422 !important;
   border-color: #263449 !important;
 }
+
+
+/* ==========================================================================
+   PSV TOOL OUTPUT DESIGN TOKENS — shared by every Tools Workbench renderer.
+   Keep output markup semantic; theme colours belong here, not in JS strings.
+   ========================================================================== */
+html[data-md-color-scheme="default"] body #psv-app.psv-workbench-v2 {
+  --psv-output-bg: #ffffff;
+  --psv-output-surface: #f8fafc;
+  --psv-output-elevated: #eef4fb;
+  --psv-output-alt: #f1f5f9;
+  --psv-output-border: #d7e1ed;
+  --psv-output-text: #1e293b;
+  --psv-output-muted: #475569;
+  --psv-output-accent: #1d4ed8;
+  --psv-output-code: #f1f5f9;
+}
+html[data-md-color-scheme="slate"] body #psv-app.psv-workbench-v2 {
+  --psv-output-bg: #07111f;
+  --psv-output-surface: #0b1728;
+  --psv-output-elevated: #12243b;
+  --psv-output-alt: #101f33;
+  --psv-output-border: #263b56;
+  --psv-output-text: #e6eef8;
+  --psv-output-muted: #b7c7dc;
+  --psv-output-accent: #93c5fd;
+  --psv-output-code: #091526;
+}
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container,
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-event-table-wrap,
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-log-event,
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-regex-match-card,
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-regex-summary,
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-ti-provider-card {
+  background-color: var(--psv-output-bg) !important;
+  color: var(--psv-output-text) !important;
+  border-color: var(--psv-output-border) !important;
+}
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container :is(p, li, span, strong, em, small, label, h1, h2, h3, h4, h5, h6, dt, dd),
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-event-table-wrap :is(p, li, span, strong, em, small) { color: inherit; }
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container .psv-tool-note,
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container .psv-event-disclaimer,
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container .psv-event-empty { color: var(--psv-output-muted) !important; }
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container :is(pre, .psv-query-output, .psv-ti-raw-json),
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container pre code,
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container .event-query code {
+  background: var(--psv-output-code) !important; color: var(--psv-output-text) !important; border-color: var(--psv-output-border) !important;
+}
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container :is(table, .psv-log-fields, .psv-regex-match-fields),
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-event-table-wrap table {
+  background: var(--psv-output-bg) !important; color: var(--psv-output-text) !important; border-color: var(--psv-output-border) !important;
+}
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container :is(table, .psv-log-fields, .psv-regex-match-fields) thead th,
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-event-table-wrap table thead th {
+  background: var(--psv-output-elevated) !important; color: var(--psv-output-accent) !important; border-color: var(--psv-output-border) !important;
+}
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container :is(table, .psv-log-fields, .psv-regex-match-fields) tbody th,
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container :is(table, .psv-log-fields, .psv-regex-match-fields) tbody td,
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-event-table-wrap table tbody th,
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-event-table-wrap table tbody td {
+  background: var(--psv-output-bg) !important; color: var(--psv-output-text) !important; border-color: var(--psv-output-border) !important;
+}
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container :is(table, .psv-log-fields, .psv-regex-match-fields) tbody tr:nth-child(even) > :is(td, th),
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-event-table-wrap table tbody tr:nth-child(even) > :is(td, th) { background: var(--psv-output-alt) !important; }
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container .event-id,
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container th[scope="row"] { color: var(--psv-output-accent) !important; }
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container :is(td, th) *,
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-event-table-wrap :is(td, th) * { color: inherit; }
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container details,
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container details summary { color: var(--psv-output-text); }
+html[data-md-color-scheme] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container a { color: var(--psv-output-accent); }
