@@ -3356,7 +3356,7 @@ CONTAINMENT::Isolated both endpoints in EDR; revoked Kerberos TGTs; blocked C2 I
     const hasOutput = tool.id === "regex" ? (regexMode === "analyzer" ? Boolean(analyzerLogs.trim()) : Boolean(regexPattern.trim() && regexLogs.trim())) : Boolean(String(currentInput || "").trim()) && Boolean(String(currentOutput || "").trim());
 
     root.innerHTML = `
-      <div id="psv-app">
+      <div id="psv-app" class="psv-workbench-v2">
         <div class="psv-tool-page">
           <div class="psv-back-bar">
             <button type="button" class="psv-back-btn" data-psv-action="back-catalog">← Back to All Tools (${TOOLS.length})</button>
