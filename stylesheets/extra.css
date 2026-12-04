@@ -2850,3 +2850,68 @@ html[data-md-color-scheme="slate"] body #psv-app.psv-workbench-v2 .psv-tool-page
 html[data-md-color-scheme="slate"] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-output-container table.psv-out-table:has(tbody tr > th:nth-child(2):last-child) tbody tr > th:first-child {
   background:#111f32 !important; color:#93c5fd !important;
 }
+
+/* Final scoped Log Analyzer palette.
+   The Log Analyzer renders key/value rows inside section.psv-log-event,
+   using row-header <th> and value <td>. Keep both cells explicit in each
+   Material scheme so generic table and nested section rules cannot leak
+   the opposite palette into computed output. */
+html[data-md-color-scheme="default"] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-terminal-box #psv-tool-result-box .psv-log-event,
+html[data-md-color-scheme="default"] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-terminal-box #psv-tool-result-box .psv-log-event table.psv-log-fields,
+html[data-md-color-scheme="default"] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-terminal-box #psv-tool-result-box .psv-log-event table.psv-log-fields tbody,
+html[data-md-color-scheme="default"] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-terminal-box #psv-tool-result-box .psv-log-event table.psv-log-fields tbody tr {
+  background: #ffffff !important;
+  color: #1e293b !important;
+  border-color: #e2e8f0 !important;
+}
+html[data-md-color-scheme="default"] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-terminal-box #psv-tool-result-box .psv-log-event h4 {
+  color: #1e293b !important;
+}
+html[data-md-color-scheme="default"] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-terminal-box #psv-tool-result-box .psv-log-event table.psv-log-fields tbody th[scope="row"] {
+  background: #eaf1f8 !important;
+  color: #1e40af !important;
+  border-color: #d8e1eb !important;
+}
+html[data-md-color-scheme="default"] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-terminal-box #psv-tool-result-box .psv-log-event table.psv-log-fields tbody td {
+  background: #ffffff !important;
+  color: #1e293b !important;
+  border-color: #e2e8f0 !important;
+}
+html[data-md-color-scheme="default"] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-terminal-box #psv-tool-result-box .psv-log-event table.psv-log-fields tbody tr:nth-child(even) > th,
+html[data-md-color-scheme="default"] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-terminal-box #psv-tool-result-box .psv-log-event table.psv-log-fields tbody tr:nth-child(even) > td {
+  background: #f1f5f9 !important;
+}
+html[data-md-color-scheme="default"] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-terminal-box #psv-tool-result-box .psv-log-event table.psv-log-fields tbody td *,
+html[data-md-color-scheme="default"] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-terminal-box #psv-tool-result-box .psv-log-event table.psv-log-fields tbody th * {
+  color: inherit !important;
+}
+
+html[data-md-color-scheme="slate"] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-terminal-box #psv-tool-result-box .psv-log-event,
+html[data-md-color-scheme="slate"] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-terminal-box #psv-tool-result-box .psv-log-event table.psv-log-fields,
+html[data-md-color-scheme="slate"] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-terminal-box #psv-tool-result-box .psv-log-event table.psv-log-fields tbody,
+html[data-md-color-scheme="slate"] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-terminal-box #psv-tool-result-box .psv-log-event table.psv-log-fields tbody tr {
+  background: #0b1422 !important;
+  color: #dce5f0 !important;
+  border-color: #263449 !important;
+}
+html[data-md-color-scheme="slate"] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-terminal-box #psv-tool-result-box .psv-log-event h4 {
+  color: #e2eaf5 !important;
+}
+html[data-md-color-scheme="slate"] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-terminal-box #psv-tool-result-box .psv-log-event table.psv-log-fields tbody th[scope="row"] {
+  background: #111f32 !important;
+  color: #93c5fd !important;
+  border-color: #263449 !important;
+}
+html[data-md-color-scheme="slate"] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-terminal-box #psv-tool-result-box .psv-log-event table.psv-log-fields tbody td {
+  background: #0b1422 !important;
+  color: #dce5f0 !important;
+  border-color: #263449 !important;
+}
+html[data-md-color-scheme="slate"] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-terminal-box #psv-tool-result-box .psv-log-event table.psv-log-fields tbody tr:nth-child(even) > th,
+html[data-md-color-scheme="slate"] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-terminal-box #psv-tool-result-box .psv-log-event table.psv-log-fields tbody tr:nth-child(even) > td {
+  background: #101c2e !important;
+}
+html[data-md-color-scheme="slate"] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-terminal-box #psv-tool-result-box .psv-log-event table.psv-log-fields tbody td *,
+html[data-md-color-scheme="slate"] body #psv-app.psv-workbench-v2 .psv-tool-page .psv-terminal-box #psv-tool-result-box .psv-log-event table.psv-log-fields tbody th * {
+  color: inherit !important;
+}
